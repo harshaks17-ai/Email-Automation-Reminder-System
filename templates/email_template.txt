@@ -1,0 +1,15 @@
+# 🔔 Upcoming Reminder Notification
+
+Hi **{{name}}**,
+
+This is an automated notification tracking engine alert for your upcoming schedule item:
+### 📌 {{title}}
+
+**Execution Metrics Details:**
+* **Current Server Timestamp (UTC):** {{current_date}}
+* **System Pipeline Status:** Active / Operational Node
+
+If you have completed this task or wish to stop receiving these automated alerts, you can update your notification status options inside your dashboard control panel.
+
+Best regards,  
+**Automation Infrastructure Unit Hub** *Dayananda Sagar Enterprise Nodes*
